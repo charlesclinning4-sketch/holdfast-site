@@ -3,7 +3,7 @@ var HOLDFAST = {
   // Web3Forms access key, created with info@holdfast.scot at https://web3forms.com
   formKey: "9a3d130c-7053-4e64-a8ee-5d5690335d83",
   // Google Calendar booking page link (Calendar > Appointment schedule > Share > link)
-  bookingUrl: "GOOGLE_BOOKING_PAGE_URL"
+  bookingUrl: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2U7c1KKheBNZfdwdr6ZqzlAazTQbN6JRJAyG1pEVY9zGprrF4xQcpRJ3aVSYWmw9s4ZQKwHjlM"
 };
 
 (function () {
