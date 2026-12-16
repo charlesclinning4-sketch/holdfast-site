@@ -1,7 +1,7 @@
 /* Holdfast site settings: fill these two in, nothing else needs changing. */
 var HOLDFAST = {
   // Web3Forms access key, created with info@holdfast.scot at https://web3forms.com
-  formKey: "WEB3FORMS_ACCESS_KEY",
+  formKey: "9a3d130c-7053-4e64-a8ee-5d5690335d83",
   // Google Calendar booking page link (Calendar > Appointment schedule > Share > link)
   bookingUrl: "GOOGLE_BOOKING_PAGE_URL"
 };
